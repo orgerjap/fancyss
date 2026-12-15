@@ -1,20 +1,20 @@
 {
-  "generated_at": 1797248901,
-  "date": "2026-12-14",
+  "generated_at": 1797347108,
+  "date": "2026-12-15",
   "source": "geotool",
   "dat": {
     "geosite.dat": {
-      "md5": "888782adc9d14ae736e0a21b4a7a489a",
-      "size": 2811278
+      "md5": "8c2b94e6ca1b64a31272a5a0cef977f0",
+      "size": 2811559
     },
     "geoip.dat": {
-      "md5": "25a899f51c42d9e24a6cf14eb57ed2aa",
-      "size": 83024
+      "md5": "0e48c0d83f332aea9237bbc1e1433488",
+      "size": 89416
     }
   },
   "site": {
     "ai": {
-      "total": 240
+      "total": 242
     },
     "apple": {
       "total": 1671
@@ -68,7 +68,7 @@
       "total": 37
     },
     "gemini": {
-      "total": 57
+      "total": 58
     },
     "gfw": {
       "total": 6715
@@ -86,7 +86,7 @@
       "total": 65
     },
     "media": {
-      "total": 1274
+      "total": 1275
     },
     "microsoft": {
       "total": 761
@@ -98,7 +98,7 @@
       "total": 24
     },
     "networktest": {
-      "total": 1959
+      "total": 1960
     },
     "openai": {
       "total": 28
@@ -113,7 +113,7 @@
       "total": 132
     },
     "proxy": {
-      "total": 25888
+      "total": 25898
     },
     "pubg": {
       "total": 15
@@ -143,7 +143,7 @@
       "total": 24
     },
     "youtube": {
-      "total": 177
+      "total": 178
     }
   },
   "ip": {
@@ -153,10 +153,10 @@
       "ipv6": 79
     },
     "cn": {
-      "total": 5430,
-      "ipv4": 4139,
-      "ipv6": 1291,
-      "ipv4_ips": 285230333
+      "total": 5720,
+      "ipv4": 4138,
+      "ipv6": 1582,
+      "ipv4_ips": 285221885
     },
     "discord": {
       "total": 13,
@@ -190,9 +190,9 @@
         "ai"
       ],
       "ip_assets": [],
-      "site_count": 240,
+      "site_count": 242,
       "ip_count": 0,
-      "total": 240
+      "total": 242
     },
     "openai": {
       "site_assets": [
@@ -217,9 +217,9 @@
         "gemini"
       ],
       "ip_assets": [],
-      "site_count": 57,
+      "site_count": 58,
       "ip_count": 0,
-      "total": 57
+      "total": 58
     },
     "telegram": {
       "site_assets": [
@@ -286,18 +286,18 @@
         "media"
       ],
       "ip_assets": [],
-      "site_count": 1274,
+      "site_count": 1275,
       "ip_count": 0,
-      "total": 1274
+      "total": 1275
     },
     "youtube": {
       "site_assets": [
         "youtube"
       ],
       "ip_assets": [],
-      "site_count": 177,
+      "site_count": 178,
       "ip_count": 0,
-      "total": 177
+      "total": 178
     },
     "netflix": {
       "site_assets": [
@@ -405,9 +405,9 @@
         "networktest"
       ],
       "ip_assets": [],
-      "site_count": 1959,
+      "site_count": 1960,
       "ip_count": 0,
-      "total": 1959
+      "total": 1960
     },
     "connectivity-check": {
       "site_assets": [
@@ -537,17 +537,17 @@
         "private"
       ],
       "site_count": 108108,
-      "ip_count": 5458,
-      "total": 113566
+      "ip_count": 5748,
+      "total": 113856
     },
     "proxy": {
       "site_assets": [
         "proxy"
       ],
       "ip_assets": [],
-      "site_count": 25888,
+      "site_count": 25898,
       "ip_count": 0,
-      "total": 25888
+      "total": 25898
     },
     "gfw": {
       "site_assets": [
