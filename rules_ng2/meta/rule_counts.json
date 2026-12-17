@@ -1,6 +1,6 @@
 {
-  "generated_at": 1797412748,
-  "date": "2026-12-16",
+  "generated_at": 1797471217,
+  "date": "2026-12-17",
   "source": "geotool",
   "dat": {
     "geosite.dat": {
@@ -8,8 +8,8 @@
       "size": 2811559
     },
     "geoip.dat": {
-      "md5": "fd047f0f802db352149a64ca89348d67",
-      "size": 83074
+      "md5": "e635dbb782c465d61116ea6e6c5d9a06",
+      "size": 83018
     }
   },
   "site": {
@@ -153,10 +153,10 @@
       "ipv6": 79
     },
     "cn": {
-      "total": 5435,
-      "ipv4": 4144,
-      "ipv6": 1291,
-      "ipv4_ips": 285229053
+      "total": 5427,
+      "ipv4": 4134,
+      "ipv6": 1293,
+      "ipv4_ips": 285232893
     },
     "discord": {
       "total": 13,
@@ -537,8 +537,8 @@
         "private"
       ],
       "site_count": 108108,
-      "ip_count": 5463,
-      "total": 113571
+      "ip_count": 5455,
+      "total": 113563
     },
     "proxy": {
       "site_assets": [
